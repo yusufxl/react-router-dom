@@ -1,9 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Palette+Mosaic&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 *{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
     text-decoration: none;
     list-style: none;
+    font-family: "Roboto" !important;
     background-color: #0e0a4b;
 }
 
@@ -25,7 +27,7 @@
     }
     &_logo{
         font-size: 30px;
-        background-color: rgb(8, 199, 228);
+        background-color: rgb(75, 6, 17);
         border-radius: 8px;
         padding: 7px 10px;
         color: #2c0fcd;
@@ -36,10 +38,10 @@
     }
     &_link{
         font-size: 25px;
-        color: green;
+        color: rgba(255, 255, 255, 0.301);
         font-weight: 600;
         &.active{
-            color: rgb(13, 215, 246);
+            color: rgb(75, 6, 17);
         }
     }
     
@@ -87,14 +89,14 @@
         margin-top: 50px;
         padding: 30px;
         border-radius: 30px;
-        background-color: rgb(48, 25, 106);
+        background-color: rgb(65, 7, 39);
     }
     &_card{
         display: flex;
         flex-direction: column;
         font-size: 16px;
         gap: 30px;
-        background-color: rgb(124, 27, 139);
+        background-color: rgb(6, 27, 31);
         color: white;
         padding: 20px 20px 40px 40px;
         border-radius: 10px;
@@ -102,13 +104,13 @@
    
 }
 .text{
-        background-color: rgb(124, 27, 139);
+        background-color: rgb(6, 27, 31);
 }
 .username{
-        background-color: rgb(124, 27, 139);
+        background-color: rgb(6, 27, 31);
 }
 .email{
-        background-color: rgb(124, 27, 139);
+        background-color: rgb(6, 27, 31);
 }
 
 
@@ -121,13 +123,13 @@
         margin-top: 50px;
          padding: 30px;
         border-radius: 30px;
-        background-color: rgb(48, 25, 106);
+        background-color: rgb(67, 64, 73);
     }
     &_card1{
         display: flex;
         flex-direction: column;
         gap: 30px;
-       background-color: rgb(131, 18, 52);
+       background-color: rgb(43, 9, 19);
         color: white;
         padding: 20px 20px 30px 25px;
         border-radius: 10px;
@@ -136,11 +138,12 @@
 }
 
 .text1{
-       background-color: rgb(131, 18, 52);
+       background-color: rgb(43, 9, 19);
        font-size: 27px;
+       font-family: "Palette";
 }
 .username1{
-        background-color: rgb(131, 18, 52);
+        background-color: rgb(43, 9, 19);
        font-size: 15px;
 
 
@@ -162,7 +165,7 @@
         display: flex;
         flex-direction: column;
         gap: 30px;
-       background-color: rgb(28, 17, 149);
+       background-color: rgb(93, 151, 1);
         color: white;
         padding: 20px 20px 50px 25px;
         border-radius: 10px;
@@ -171,11 +174,15 @@
 }
 
 .text2{
-       background-color: rgb(28, 17, 149);
+       background-color: rgb(93, 151, 1);
        font-size: 27px;
+       color: #fff;
+       text-align: center;
 }
 .username2{
-        background-color: rgb(28, 17, 149);
+        background-color: rgb(93, 151, 1);
        font-size: 20px;
        color: rgb(161, 169, 222);
+    color: #fff;
+    text-align: center;
 }
